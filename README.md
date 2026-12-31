@@ -30,7 +30,14 @@ pnpm lint
 pnpm format         # 整形(確認だけなら pnpm format:check)
 ```
 
-## キー操作(トップ画面)
+## キー操作
+
+どの画面でも使える操作(macOS では `Ctrl` の代わりに `Command`):
+
+- `Ctrl + +` / `Ctrl + -`: 拡大 / 縮小
+- `Ctrl + 0`: 元の大きさに戻す
+
+トップ画面での操作:
 
 - `V`: カウンターの表示 / 非表示
 - `Shift + R`: カウンターを 0 に戻す
