@@ -4,9 +4,8 @@ Tauri 2 + React + Vite 製のガチャアプリ(1080×1920 縦画面)。対象 O
 
 ## 必要なもの
 
-- Node.js 22.12 以上
-- pnpm(バージョンは `package.json` の `packageManager` を参照)
-- Rust と、OS ごとの [Tauri の前提パッケージ](https://v2.tauri.app/start/prerequisites/)
+- [mise](https://mise.jdx.dev/)(Node.js、pnpm、Rust を `mise.toml` のバージョンで導入する)
+- OS ごとの [Tauri の前提パッケージ](https://v2.tauri.app/start/prerequisites/)
 
 Ubuntu / Debian では次のパッケージが必要(GStreamer は効果音の再生に使う)。
 
@@ -19,6 +18,7 @@ sudo apt install libwebkit2gtk-4.1-dev build-essential curl wget file \
 ## コマンド
 
 ```sh
+mise trust && mise install
 pnpm install
 
 pnpm tauri dev      # アプリを開発モードで起動
