@@ -1,29 +1,36 @@
 # gacha
 
-## Project setup
-```
-yarn install
+Tauri 2 + React + Vite 製のガチャアプリ(1080×1920 縦画面)。対象 OS は Windows、macOS、Linux。
+
+## 必要なもの
+
+- Node.js 22.12 以上
+- pnpm(バージョンは `package.json` の `packageManager` を参照)
+- Rust と、OS ごとの [Tauri の前提パッケージ](https://v2.tauri.app/start/prerequisites/)
+
+Ubuntu / Debian では次のパッケージが必要(GStreamer は効果音の再生に使う)。
+
+```sh
+sudo apt install libwebkit2gtk-4.1-dev build-essential curl wget file \
+  libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev \
+  gstreamer1.0-plugins-good
 ```
 
-### Compiles and hot-reloads for development
-```
-yarn run serve
+## コマンド
+
+```sh
+pnpm install
+
+pnpm tauri dev      # アプリを開発モードで起動
+pnpm tauri build    # 実行中の OS 向けにインストーラーを作成
+
+pnpm dev            # 画面だけをブラウザで確認(カウンターは保存されない)
+pnpm build          # 型チェックとフロントのビルド
+pnpm lint
+pnpm format         # 整形(確認だけなら pnpm format:check)
 ```
 
-### Compiles and minifies for production
-```
-yarn run build
-```
+## キー操作(トップ画面)
 
-### Run your tests
-```
-yarn run test
-```
-
-### Lints and fixes files
-```
-yarn run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+- `V`: カウンターの表示 / 非表示
+- `Shift + R`: カウンターを 0 に戻す

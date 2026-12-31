@@ -8,8 +8,7 @@ node_modules
 
 # Log files
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+pnpm-debug.log*
 
 # Editor directories and files
 .idea
@@ -20,8 +19,9 @@ yarn-error.log*
 *.sln
 *.sw?
 
-#Electron-builder output
-/dist_electron
+# Tauri
+/src-tauri/target
+/src-tauri/gen/schemas
 
 ### https://raw.github.com/github/gitignore/e32de69dc7a71f84b1da648a5d893dd8bcc87d8a/Global/VisualStudioCode.gitignore
 
