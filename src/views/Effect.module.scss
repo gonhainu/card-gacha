@@ -1,0 +1,69 @@
+.page {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+}
+.back {
+  position: absolute;
+  right: 30px;
+  top: 25px;
+  z-index: 10;
+  width: 120px;
+  height: 120px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  &:disabled {
+    pointer-events: none;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}
+.container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+  z-index: 1;
+  background-image: url('/img/top/RS_gacha_back.png');
+  img {
+    pointer-events: none;
+  }
+}
+.card {
+  position: absolute;
+  perspective: 1000px;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+}
+.smooth,
+.rough {
+  position: absolute;
+  top: 700px;
+  left: 0;
+  right: 0;
+  width: 686px;
+  height: 1000px;
+  margin: auto;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.smooth {
+  transform: rotateY(-180deg);
+}
+.whiteout {
+  background: white;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+}

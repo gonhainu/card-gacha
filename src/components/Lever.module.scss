@@ -1,0 +1,14 @@
+.lever {
+  position: absolute;
+  left: 300px;
+  top: 1370px;
+  z-index: 4;
+  width: 480px;
+  height: 480px;
+  background-image: url('/img/lever2.png');
+  background-size: cover;
+  border-radius: 50%;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
