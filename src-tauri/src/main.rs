@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    carddass_lib::run()
+    card_gacha_lib::run()
 }
