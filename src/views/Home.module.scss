@@ -1,0 +1,13 @@
+.home {
+  width: 1080px;
+  height: 1920px;
+  background-image: url('/img/back01.png');
+  background-size: cover;
+}
+.counter {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  font-size: 50px;
+}

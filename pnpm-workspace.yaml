@@ -1,0 +1,3 @@
+allowBuilds:
+  # ビルド済みバイナリが使われるため、ソースからのビルドは不要
+  '@parcel/watcher': false

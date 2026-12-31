@@ -1,0 +1,5 @@
+[tools]
+node = "22.15.0"
+# package.json の packageManager と合わせる
+pnpm = "12.31.0"
+rust = "1.100.1"

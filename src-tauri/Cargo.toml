@@ -1,0 +1,17 @@
+[package]
+name = "carddass"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+# Windows で bin と lib の出力名が衝突しないように別名にする
+name = "carddass_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-store = "2"

@@ -1,0 +1,16 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  // レバーを回したまま画面が切り替わると、ドラッグの続きで全体が選択されるため
+  -webkit-user-select: none;
+  user-select: none;
+}
+#app {
+  font-family: 'Avenir', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-align: center;
+  color: #2c3e50;
+}
